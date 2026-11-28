@@ -84,7 +84,7 @@ output "Dell Inc. DELL SE2726D 4DPBXF4" {
     mode "2560x1440@143.967"
     // 2560x1440@119.998
     // 1920x1080@119.879
-    variable-refresh-rate
+    // variable-refresh-rate
     focus-at-startup
     hot-corners {
         bottom-right
