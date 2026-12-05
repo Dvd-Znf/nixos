@@ -248,8 +248,7 @@
     cliphist
     gimp
     libnotify
-    nvtopPackages.nvidia
-    nvtopPackages.intel
+    nvtop
     (catppuccin-sddm.override {
       font = "Comic Mono";
       fontSize = "12";
