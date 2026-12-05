@@ -170,6 +170,19 @@
   #   enable = true;
   # };
 
+  specialisation.externalMonitor.configuration = {
+    home-manager.users.color.xdg.configFile."niri/config.kdl".source = lib.mkForce (
+      pkgs.writeText "niri-config.kdl" (
+        builtins.readFile ./niri/config.kdl
+        + ''
+          output "eDP-1" {
+            off
+          }
+        ''
+      )
+    );
+  };
+
   virtualisation.libvirtd.enable = false;
   programs.virt-manager.enable = false;
   virtualisation.spiceUSBRedirection.enable = false;
