@@ -284,6 +284,7 @@
     swi-prolog
     sshfs
     jq
+    feishin
   ];
 
   fonts.packages =
