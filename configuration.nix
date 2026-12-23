@@ -273,9 +273,6 @@
     devenv
     tor-browser
     heroic
-    # jetbrains.idea
-    # jdk21
-    # antlr
     (haskellPackages.ghcWithPackages (pkgs: [
       pkgs.haskell-language-server
       pkgs.cabal-install
